@@ -2,9 +2,9 @@
   "name": "base-arb-bot",
   "version": "1.0.0",
   "type": "module",
-  "main": "index.js",
+  "main": "unified_flash_scanner.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node unified_flash_scanner.js"
   },
   "dependencies": {
     "ethers": "^6.13.0"
